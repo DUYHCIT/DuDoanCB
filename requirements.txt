@@ -1,0 +1,19 @@
+# --- Các thư viện lõi cho Data Science & Machine Learning ---
+numpy
+pandas
+scipy
+scikit-learn
+pyarrow
+
+# --- Trực quan hóa dữ liệu ---
+matplotlib
+seaborn
+
+# --- Xử lý thời gian & Ngày lễ ---
+holidays
+timezonefinder
+
+# --- Môi trường Jupyter & Notebook ---
+jupyterlab
+notebook
+ipykernel
